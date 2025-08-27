@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check-in Estaciones</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+    h1 { text-align: center; color: #333; }
+    label { display: block; margin-top: 10px; }
+    select, input, textarea { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+    button { margin-top: 15px; padding: 10px; width: 100%; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <h1>Check-in Estaciones</h1>
+  <form name="checkin" netlify>
+    <label>Nombre del operador:</label>
+    <input type="text" name="operador" required>
+
+    <label>Fecha de revisión:</label>
+    <input type="date" name="fecha" required>
+
+    <label>Piso:</label>
+    <select name="piso" required>
+      <option value="">Seleccione...</option>
+      <option>Piso 7</option>
+      <option>Piso 8</option>
+      <option>Piso 9</option>
+      <option>Piso 10</option>
+    </select>
+
+    <label>Estación/Sala:</label>
+    <input type="text" name="estacion" placeholder="Ej: P351, SR18" required>
+
+    <label>Cable de red:</label>
+    <select name="cable_red">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+
+    <label>Monitor:</label>
+    <select name="monitor">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+
+    <label>Cable HDMI:</label>
+    <select name="hdmi">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+
+    <label>Cable Ethernet:</label>
+    <select name="ethernet">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+
+    <label>Punto Ethernet:</label>
+    <select name="punto_ethernet">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+
+    <label>Observaciones:</label>
+    <textarea name="observaciones"></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>
