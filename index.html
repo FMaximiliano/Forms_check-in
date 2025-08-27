@@ -12,19 +12,54 @@
   <form name="checkin" method="POST" data-netlify="true" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="checkin">
   
-    <p>
-      <label>Nombre: <input type="text" name="nombre" required></label>
-    </p>
+    <label>Nombre del operador:</label>
+    <input type="text" name="operador" required>
   
-    <p>
-      <label>Comentario: <textarea name="comentario"></textarea></label>
-    </p>
+    <label>Fecha de revisión:</label>
+    <input type="date" name="fecha" required>
   
-    <p>
-      <button type="submit">Enviar</button>
-    </p>
+    <label>Piso:</label>
+    <select name="piso" required>
+      <option value="">Seleccione...</option>
+      <option>Piso 7</option>
+      <option>Piso 8</option>
+      <option>Piso 9</option>
+      <option>Piso 10</option>
+    </select>
+  
+    <label>Estación/Sala:</label>
+    <input type="text" name="estacion" required>
+  
+    <label>Cable de red:</label>
+    <select name="cable_red">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+  
+    <label>Monitor:</label>
+    <select name="monitor">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+  
+    <label>Cable HDMI:</label>
+    <select name="hdmi">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+  
+    <label>Cable Ethernet:</label>
+    <select name="ethernet">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+  
+    <label>Punto Ethernet:</label>
+    <select name="punto_ethernet">
+      <option>Bueno</option><option>Malo</option><option>No tiene</option>
+    </select>
+  
+    <label>Observaciones:</label>
+    <textarea name="observaciones"></textarea>
+  
+    <button type="submit">Enviar</button>
   </form>
-  
   
   <!-- 🔹 Aquí termina tu formulario -->
 
